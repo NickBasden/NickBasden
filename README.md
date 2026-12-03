@@ -1,5 +1,5 @@
 <!-- 🏁 RACING-THEMED GITHUB PROFILE README
-     Replace every YOUR_USERNAME / YOUR NAME / placeholder below with your own info. -->
+     Replace every NickBasden / YOUR NAME / placeholder below with your own info. -->
 
 <div align="center">
 
@@ -7,8 +7,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2800&pause=900&color=E10600&center=true&vCenter=true&width=650&lines=Lights+out+and+away+we+go!+%F0%9F%9A%A6;Shipping+code+at+300+km%2Fh;Zero+pit+stops+between+idea+and+deploy;Tuning+performance%2C+one+lap+at+a+time" alt="Typing SVG" />
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=LAPS%20VIEWED&color=e10600&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/YOUR_USERNAME?label=PIT%20CREW&style=for-the-badge&color=0d0d0d&labelColor=e10600)
+![Profile Views](https://komarev.com/ghpvc/?username=NickBasden&label=LAPS%20VIEWED&color=e10600&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/NickBasden?label=PIT%20CREW&style=for-the-badge&color=0d0d0d&labelColor=e10600)
 
 </div>
 
@@ -35,6 +35,7 @@ fun_fact:    Something about you that makes people say "wait, really?"
 
 **Engine (Languages)**
 
+![C](https://img.shields.io/badge/C-0d0d0d?style=for-the-badge&logo=c&logoColor=A8B9CC)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0d0d0d?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![TypeScript](https://img.shields.io/badge/TypeScript-0d0d0d?style=for-the-badge&logo=typescript&logoColor=3178C6)
 ![Python](https://img.shields.io/badge/Python-0d0d0d?style=for-the-badge&logo=python&logoColor=3776AB)
@@ -61,9 +62,10 @@ fun_fact:    Something about you that makes people say "wait, really?"
 
 | Pos | Project | Description | Stack |
 |:---:|:--------|:------------|:------|
-| 🥇 | [**Project One**](https://github.com/YOUR_USERNAME/project-one) | Your best work — what it does in one line | `React` `Node` |
-| 🥈 | [**Project Two**](https://github.com/YOUR_USERNAME/project-two) | Something you're proud of | `Python` `FastAPI` |
-| 🥉 | [**Project Three**](https://github.com/YOUR_USERNAME/project-three) | A fun side project or experiment | `Go` `Docker` |
+| 🥇 | [**iracing-app**](https://github.com/NickBasden/iracing-app) | An app built around iRacing — sim racing meets code | `TBD` |
+| 🥈 | [**Gryph-Runner-Game**](https://github.com/NickBasden/Gryph-Runner-Game) | A runner-style game written in C | `C` |
+| 🥉 | [**Paging-and-cache-replacement**](https://github.com/NickBasden/Paging-and-cache-replacement) | Simulating memory paging and cache replacement policies | `C` |
+| 🔧 | [**portfolio-pt-2**](https://github.com/NickBasden/portfolio-pt-2) | My personal portfolio, round two | `TBD` |
 
 ---
 
@@ -71,10 +73,10 @@ fun_fact:    Something about you that makes people say "wait, really?"
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=e10600&icon_color=ffcc00&text_color=ffffff&rank_icon=github" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=e10600&text_color=ffffff&langs_count=6" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=NickBasden&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=e10600&icon_color=ffcc00&text_color=ffffff&rank_icon=github" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NickBasden&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=e10600&text_color=ffffff&langs_count=6" />
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=0d0d0d&ring=e10600&fire=ffcc00&currStreakLabel=e10600&sideLabels=ffffff&dates=aaaaaa&currStreakNum=ffffff&sideNums=ffffff" />
+<img src="https://streak-stats.demolab.com?user=NickBasden&hide_border=true&background=0d0d0d&ring=e10600&fire=ffcc00&currStreakLabel=e10600&sideLabels=ffffff&dates=aaaaaa&currStreakNum=ffffff&sideNums=ffffff" />
 
 </div>
 
