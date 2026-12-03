@@ -17,14 +17,14 @@
 ## 🚦 Starting Grid
 
 ```yaml
-driver:      YOUR NAME
-team:        YOUR COMPANY / SCHOOL / "Independent Racing"
-home_track:  YOUR CITY, COUNTRY
-car_number:  "#00"
-racing_on:   The project you're focused on right now
-pit_crew:    Open to collaborating on ... (open source, side projects, etc.)
+driver:      NickBasden 
+team:        University of Guelph
+home_track:  Guelph, Canada
+car_number:  "#20"
+racing_on:   United Way Portal
+pit_crew:    TBD
 fuel:        ☕ Coffee — high octane only
-fun_fact:    Something about you that makes people say "wait, really?"
+fun_fact:    I like cars
 ```
 
 ---
