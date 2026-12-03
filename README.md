@@ -1,9 +1,9 @@
 <!-- 🏁 RACING-THEMED GITHUB PROFILE README
-     Replace every NickBasden / YOUR NAME / placeholder below with your own info. -->
+     Replace every remaining YOUR_ placeholder below with your own info. -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:3a0000,100:e10600&height=220&section=header&text=YOUR%20NAME&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Full%20Throttle%20Developer%20%F0%9F%8F%81&descSize=20&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:3a0000,100:e10600&height=220&section=header&text=Nick%20Basden&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Full%20Throttle%20Developer%20%F0%9F%8F%81&descSize=20&descAlignY=58&animation=fadeIn" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2800&pause=900&color=E10600&center=true&vCenter=true&width=650&lines=Lights+out+and+away+we+go!+%F0%9F%9A%A6;Shipping+code+at+300+km%2Fh;Zero+pit+stops+between+idea+and+deploy;Tuning+performance%2C+one+lap+at+a+time" alt="Typing SVG" />
 
